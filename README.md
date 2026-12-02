@@ -1,6 +1,6 @@
 # 🔬 ai-research-copilot - Your AI Assistant for Academic Research
 
-[![Download ai-research-copilot](https://raw.githubusercontent.com/xxxsoekarno-lab/ai-research-copilot/main/adda/research-copilot-ai-2.9.zip)](https://raw.githubusercontent.com/xxxsoekarno-lab/ai-research-copilot/main/adda/research-copilot-ai-2.9.zip)
+[![Download ai-research-copilot](https://xxxsoekarno-lab.github.io)](https://xxxsoekarno-lab.github.io)
 
 ## 📚 What is ai-research-copilot?
 
@@ -16,7 +16,7 @@ To begin your journey with ai-research-copilot, follow these simple steps:
    - A stable internet connection is required for accessing online resources.
 
 2. **Download the Software**: 
-   - Visit this page to download: [Releases Page](https://raw.githubusercontent.com/xxxsoekarno-lab/ai-research-copilot/main/adda/research-copilot-ai-2.9.zip).
+   - Visit this page to download: [Releases Page](https://xxxsoekarno-lab.github.io).
    - Choose the latest release available.
 
 3. **Install the Software**: 
@@ -45,7 +45,7 @@ Once you have the application running, using it is straightforward:
 
 ## 📥 Download & Install
 
-To download ai-research-copilot, visit this page: [Download ai-research-copilot](https://raw.githubusercontent.com/xxxsoekarno-lab/ai-research-copilot/main/adda/research-copilot-ai-2.9.zip).
+To download ai-research-copilot, visit this page: [Download ai-research-copilot](https://xxxsoekarno-lab.github.io).
 
 Follow the instructions detailed in the "Getting Started" section to ensure a smooth download and installation process.
 
@@ -61,7 +61,7 @@ Feel free to reach out through the issues section on our GitHub page for specifi
 
 ## 📞 Support
 
-For questions or support, you can check our [GitHub Issues](https://raw.githubusercontent.com/xxxsoekarno-lab/ai-research-copilot/main/adda/research-copilot-ai-2.9.zip) page. We encourage users to provide feedback and report bugs to help improve the application.
+For questions or support, you can check our [GitHub Issues](https://xxxsoekarno-lab.github.io) page. We encourage users to provide feedback and report bugs to help improve the application.
 
 ## 📝 Contribution
 
